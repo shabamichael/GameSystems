@@ -8,6 +8,11 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+# Generate compilation database for IntelliSense
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+
+
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY
     "${CMAKE_BINARY_DIR}/bin/$<CONFIG>"
 )
@@ -19,12 +24,12 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY
 set(SDL_TESTS OFF CACHE BOOL "Build SDL tests")
 set(SDL_EXAMPLES OFF CACHE BOOL "Build SDL examples")
 
-set(SDL_X11_XCURSOR OFF CACHE BOOL "Enable SDL3 X11 cursor support")
-set(SDL_X11_XINPUT OFF CACHE BOOL "Enable SDL3 X11 input support")
-set(SDL_X11_XFIXES OFF CACHE BOOL "Enable SDL3 X11 fixes support")
-set(SDL_X11_XRANDR OFF CACHE BOOL "Enable SDL3 X11 RandR support")
-set(SDL_X11_XSCRNSAVER OFF CACHE BOOL "Enable SDL3 X11 screen saver support")
-set(SDL_X11_XTEST OFF CACHE BOOL "Enable SDL3 X11 test support")
+set(SDL_X11_XCURSOR ON CACHE BOOL "Enable SDL3 X11 cursor support")
+set(SDL_X11_XINPUT ON CACHE BOOL "Enable SDL3 X11 input support")
+set(SDL_X11_XFIXES ON CACHE BOOL "Enable SDL3 X11 fixes support")
+set(SDL_X11_XRANDR ON CACHE BOOL "Enable SDL3 X11 RandR support")
+set(SDL_X11_XSCRNSAVER ON CACHE BOOL "Enable SDL3 X11 screen saver support")
+set(SDL_X11_XTEST ON CACHE BOOL "Enable SDL3 X11 test support")
 set(SDL_X11_XRANDR ON CACHE BOOL "Enable XRandR support" FORCE)
 
 
