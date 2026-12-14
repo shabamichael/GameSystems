@@ -27,10 +27,14 @@
                 "ms-vscode.cpptools-extension-pack",
                 "matepek.vscode-catch2-test-adapter",
                 "xaver.clang-format",
-                "streetsidesoftware.code-spell-checker"
+                "streetsidesoftware.code-spell-checker",
+                "llvm-vs-code-extensions.vscode-clangd"
             ],
 
             "settings": {
+                "C_Cpp.default.cppStandard": "c++23",
+                "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+                "C_Cpp.errorSquiggles": "enabled",
                 "[cpp]": {
                     "editor.suggestSelection": "first",
                     "editor.quickSuggestions": {
@@ -48,7 +52,9 @@
                     "editor.parameterHints.enabled": true,
                     "editor.formatOnType": true,
                     "editor.semanticHighlighting.enabled": true,
-                    "editor.inlayHints.enabled": "on"
+                    "editor.inlayHints.enabled": "on",
+                    "editor.inlineSuggest.enabled": true,
+                    "cmake.configureOnOpen": true
                 },
 
                 "clangd.arguments": [
