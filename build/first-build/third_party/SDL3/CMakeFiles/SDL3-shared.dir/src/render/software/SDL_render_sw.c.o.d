@@ -1,0 +1,27 @@
+third_party/SDL3/CMakeFiles/SDL3-shared.dir/src/render/software/SDL_render_sw.c.o: \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_render_sw.c \
+ /usr/include/stdc-predef.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/SDL_internal.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../SDL_sysrender.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_surface_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_blit.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../SDL_yuv_sw_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_render_sw_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_draw.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_surface_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_blendfillrect.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_blendline.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_blendpoint.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_drawline.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_drawpoint.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/SDL_triangle.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_pixels_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_rotate.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_sysvideo.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_vulkan.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_stdinc.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_error.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_video.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_begin_code.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_close_code.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/render/software/../../video/SDL_surface_c.h

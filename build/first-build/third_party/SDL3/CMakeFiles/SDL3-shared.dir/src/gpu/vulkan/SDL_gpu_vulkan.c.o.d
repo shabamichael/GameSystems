@@ -1,0 +1,34 @@
+third_party/SDL3/CMakeFiles/SDL3-shared.dir/src/gpu/vulkan/SDL_gpu_vulkan.c.o: \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/SDL_gpu_vulkan.c \
+ /usr/include/stdc-predef.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/SDL_internal.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/vulkan.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/vk_platform.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/vulkan_core.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codecs_common.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std_encode.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std_encode.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h264std_decode.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_h265std_decode.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std_decode.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/../vk_video/vulkan_video_codec_av1std.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/khronos/vulkan/vulkan_beta.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_vulkan.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_stdinc.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_error.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_video.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_begin_code.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_close_code.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../SDL_sysgpu.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/SDL_sysvideo.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/SDL_surface_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../video/SDL_blit.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/../../events/SDL_windowevents_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/gpu/vulkan/SDL_gpu_vulkan_vkfuncs.h

@@ -1,0 +1,16 @@
+third_party/SDL3/CMakeFiles/SDL3-shared.dir/src/core/unix/SDL_appid.c.o: \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/core/unix/SDL_appid.c \
+ /usr/include/stdc-predef.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/SDL_internal.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/core/unix/SDL_appid.h \
+ /usr/include/unistd.h /usr/include/features.h \
+ /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
+ /usr/include/x86_64-linux-gnu/bits/environments.h \
+ /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+ /usr/include/x86_64-linux-gnu/bits/types.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+ /usr/include/x86_64-linux-gnu/bits/confname.h \
+ /usr/include/x86_64-linux-gnu/bits/getopt_posix.h \
+ /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
+ /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
+ /usr/include/linux/close_range.h

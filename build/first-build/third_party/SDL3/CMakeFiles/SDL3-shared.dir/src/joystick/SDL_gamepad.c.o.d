@@ -1,0 +1,36 @@
+third_party/SDL3/CMakeFiles/SDL3-shared.dir/src/joystick/SDL_gamepad.c.o: \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/SDL_gamepad.c \
+ /usr/include/stdc-predef.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/SDL_internal.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/SDL_sysjoystick.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/SDL_joystick_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/SDL_steam_virtual_gamepad.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/SDL_gamepad_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/SDL_gamepad_db.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/controller_type.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/usb_ids.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/hidapi/SDL_hidapi_flydigi.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/hidapi/SDL_hidapi_nintendo.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/hidapi/SDL_hidapi_sinput.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_events_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/../video/SDL_sysvideo.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_vulkan.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_stdinc.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_error.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_video.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_begin_code.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_close_code.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/../video/SDL_surface_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/../video/SDL_blit.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_clipboardevents_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_displayevents_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_dropevents_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_keyboard_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_keymap_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_mouse_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_touch_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_pen_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/../SDL_internal.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../events/SDL_windowevents_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../SDL_hints_c.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/src/joystick/../SDL_internal.h
