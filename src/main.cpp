@@ -8,9 +8,9 @@
 
 int main(int argc, char* argv[])
 {
-
     (void)argc;
     (void)argv;
+
 
     const char* title = "SDL Starter";
     const int width = 960;
@@ -38,6 +38,43 @@ int main(int argc, char* argv[])
         return 1;
     }
 
+    //Handling and processing windows events
+    bool running  = true;       //controls applications lifetime
+    int exitCode = 0;
+
+    while(running){
+        SDL_Event event;
+        
+        //Reading events from the event queue
+        while(SDL_PollEvent(&event)){       //retrieves or removes the next event from events queue
+            
+            
+            if (event.type == SDL_EVENT_WINDOW_MINIMIZED) {
+                std::cout << "Window Minimized\n";
+            } 
+            else if (event.type == SDL_EVENT_WINDOW_MOVED) {
+                std::cout << "Window Moved\n";
+            } else if (event.type == SDL_EVENT_WINDOW_MOUSE_ENTER) {
+                std::cout << "Cursor Entered the Window\n";
+             }
+            
+            if (event.type == SDL_EVENT_WINDOW_MOUSE_ENTER) {
+                SDL_SetWindowTitle(window, "Mouse Inside the Window");
+            } 
+            else if (event.type == SDL_EVENT_WINDOW_MOUSE_LEAVE) {
+                SDL_SetWindowTitle( window, "Mouse Outside the Window");
+            
+            if(event.type == SDL_EVENT_QUIT){  //We need to know what kind of events we're looking for 
+                printf("Quit event filtered out -- try again.\n");
+                running = false;
+            }
+        }
+        if(!running)
+        {
+            break;
+        }
+    }
+
     if(renderer){
         SDL_DestroyRenderer(renderer);
     }
@@ -54,5 +91,6 @@ int main(int argc, char* argv[])
     SDL_Quit();
 
 
-    return 0;
+    return exitCode;
+}
 }
