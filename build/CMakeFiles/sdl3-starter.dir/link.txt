@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/sdl3-starter.dir/src/main.cpp.o" -o bin/sdl3-starter  -Wl,-rpath,/workspaces/building-2d-sdl3/build/bin bin/libSDL3.so.0.4.22 

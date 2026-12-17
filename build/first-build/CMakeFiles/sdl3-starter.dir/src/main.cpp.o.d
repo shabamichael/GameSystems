@@ -1,6 +1,6 @@
 CMakeFiles/sdl3-starter.dir/src/main.cpp.o: \
  /workspaces/building-2d-sdl3/src/main.cpp /usr/include/stdc-predef.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_error.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_stdinc.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_platform_defines.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h /usr/include/string.h \
@@ -33,30 +33,31 @@ CMakeFiles/sdl3-starter.dir/src/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_begin_code.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_close_code.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_assert.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_asyncio.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_atomic.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_audio.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_pixels.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_endian.h \
  /usr/include/endian.h /usr/include/x86_64-linux-gnu/bits/endian.h \
  /usr/include/x86_64-linux-gnu/bits/endianness.h \
  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_error.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_timer.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_video.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_properties.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_rect.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_surface.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_blendmode.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_iostream.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_assert.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_asyncio.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_atomic.h \
+ /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_audio.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_mutex.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_thread.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_properties.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_iostream.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_bits.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_blendmode.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_camera.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_pixels.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_surface.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_rect.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_clipboard.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_cpuinfo.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_dialog.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_video.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_dlopennote.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_events.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_gamepad.h \
@@ -88,18 +89,23 @@ CMakeFiles/sdl3-starter.dir/src/main.cpp.o: \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_storage.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_system.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_time.h \
- /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_timer.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_tray.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_version.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_oldnames.h \
  /workspaces/building-2d-sdl3/third_party/include/SDL3-3.4.22/include/SDL3/SDL_main.h \
- /usr/include/c++/13/iostream /usr/include/c++/13/bits/requires_hosted.h \
+ /usr/include/c++/13/cstdio \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
- /usr/include/c++/13/pstl/pstl_config.h /usr/include/c++/13/ostream \
- /usr/include/c++/13/ios /usr/include/c++/13/iosfwd \
- /usr/include/c++/13/bits/stringfwd.h \
+ /usr/include/c++/13/pstl/pstl_config.h /usr/include/stdio.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+ /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+ /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+ /usr/include/c++/13/iostream /usr/include/c++/13/bits/requires_hosted.h \
+ /usr/include/c++/13/ostream /usr/include/c++/13/ios \
+ /usr/include/c++/13/iosfwd /usr/include/c++/13/bits/stringfwd.h \
  /usr/include/c++/13/bits/memoryfwd.h /usr/include/c++/13/bits/postypes.h \
  /usr/include/c++/13/cwchar /usr/include/c++/13/exception \
  /usr/include/c++/13/bits/exception.h \
@@ -188,15 +194,9 @@ CMakeFiles/sdl3-starter.dir/src/main.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/select.h \
  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
  /usr/include/alloca.h /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
- /usr/include/c++/13/bits/std_abs.h /usr/include/c++/13/cstdio \
- /usr/include/stdio.h /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
- /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
- /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
- /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
- /usr/include/c++/13/cerrno /usr/include/errno.h \
- /usr/include/x86_64-linux-gnu/bits/errno.h /usr/include/linux/errno.h \
- /usr/include/x86_64-linux-gnu/asm/errno.h \
+ /usr/include/c++/13/bits/std_abs.h /usr/include/c++/13/cerrno \
+ /usr/include/errno.h /usr/include/x86_64-linux-gnu/bits/errno.h \
+ /usr/include/linux/errno.h /usr/include/x86_64-linux-gnu/asm/errno.h \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \

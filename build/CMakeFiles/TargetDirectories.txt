@@ -1,0 +1,8 @@
+/workspaces/building-2d-sdl3/build/CMakeFiles/sdl3-starter.dir
+/workspaces/building-2d-sdl3/build/CMakeFiles/edit_cache.dir
+/workspaces/building-2d-sdl3/build/CMakeFiles/rebuild_cache.dir
+/workspaces/building-2d-sdl3/build/third_party/SDL3/CMakeFiles/SDL3-shared.dir
+/workspaces/building-2d-sdl3/build/third_party/SDL3/CMakeFiles/SDL3_test.dir
+/workspaces/building-2d-sdl3/build/third_party/SDL3/CMakeFiles/SDL_uclibc.dir
+/workspaces/building-2d-sdl3/build/third_party/SDL3/CMakeFiles/edit_cache.dir
+/workspaces/building-2d-sdl3/build/third_party/SDL3/CMakeFiles/rebuild_cache.dir
