@@ -1,18 +1,20 @@
-#include <SDL3/SDL.h>       /* All SDL App's need this */
+#include "SDL3/SDL_error.h"
+#include "SDL3/SDL_pixels.h"
+#include "SDL3/SDL_timer.h"
+#include "SDL3/SDL_video.h"
+#include <SDL3/SDL.h> /* All SDL App's need this */
 #include <SDL3/SDL_main.h>
+#include <SDL3/SDL_render.h>
+#include <cstdio>
 #include <iostream>
 #include <stdio.h>
-#include <cstdio>
-#include <SDL3/SDL_render.h>
-
 
 int main(int argc, char* argv[])
 {
     (void)argc;
     (void)argv;
 
-
-    const char* title = "SDL Starter";
+    const char *title = "SDL3 Starter to my first SDL3 Game";
     const int width = 960;
     const int height = 540;
 
@@ -73,8 +75,14 @@ int main(int argc, char* argv[])
         {
             break;
         }
-    }
-
+        if (!SDL_SetRenderDrawColor(renderer, 20, 28, 40, SDL_ALPHA_OPAQUE) ||
+            !SDL_RenderClear(renderer) || !SDL_RenderPresent(renderer)) {
+          std::fprintf(stderr, "Rendering failed: %s\n", SDL_GetError());
+          exitCode = 1;
+          running = false;
+        }
+        SDL_Delay(1600);
+        }
     if(renderer){
         SDL_DestroyRenderer(renderer);
     }
@@ -86,11 +94,14 @@ int main(int argc, char* argv[])
 
     // Do game logic, present a frame, etc.
 
+    return exitCode;
+    }
+    // Release resource and end the application
+    SDL_DestroyRenderer(renderer);
+    SDL_DestroyWindow(window);
 
     // Clean up
     SDL_Quit();
 
-
     return exitCode;
-}
 }
